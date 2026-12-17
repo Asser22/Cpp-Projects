@@ -1,22 +1,9 @@
-# 🧮 Cpp-Projects
+# C++ Practice Programs
+Small, independent programs covering arithmetic, control flow and text I/O. Start with [adding numbers](Adding%20Three%20Numbers%20C%2B%2B), [area of a circle](Area%20of%20Circle) or [swapping values](SwapVariables).
 
-Welcome to my collection of C++ mini-projects! This repository showcases a range of beginner-friendly programs that cover fundamental C++ concepts through hands-on coding.
-
-## 📁 Projects Included
-
-- 🔢 **Adding Three Numbers** – Simple arithmetic addition
-- 🎯 **Guessing Game** – Number guessing game with logic
-- 📏 **Area of Circle** – Calculate area using radius
-- 🔐 **Login System** – Basic user authentication
-- 🧠 **Math Calculation** – General math operations
-- 📝 **Print String** – Simple string output
-- ⏰ **Reminder App** – Prints reminders
-- 🔄 **Swap Variables** – Swaps two variable values
-- 📚 **Book Shop** – Basic shop inventory logic
-- 💡 **Variables Demo** – Introduction to variables
-
-## 🚀 Getting Started
-
-Clone the repo:
-```bash
-git clone https://github.com/Asser22/Cpp-Projects.git
+## Build a single exercise
+Some sources have descriptive filenames without extensions. Tell the compiler to treat them as C++:
+```sh
+c++ -x c++ "Adding Three Numbers C++" -o add-numbers
+./add-numbers
+```
